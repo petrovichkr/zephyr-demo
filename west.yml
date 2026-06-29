@@ -1,14 +1,16 @@
 manifest:
   remotes:
-  - name: zephyr
+  - name: zephyrproject
     url-base: https://github.com/zephyrproject-rtos
   projects:
   - name: zephyr
-    remote: zephyr
-    revision: v4.2.0
+    remote: zephyrproject
+    revision: v4.3.0
     west-commands: scripts/west-commands.yml
     import:
-      path-prefix: deps/zephyr
+      path-prefix: dist/zephyrproject
       name-allowlist:
         - cmsis_6
         - hal_stm32
+        - loramac-node
+

@@ -4,8 +4,7 @@
         "marus25.cortex-debug",
         "ms-vscode.cmake-tools",
         "nordic-semiconductor.nrf-devicetree",
-        "nordic-semiconductor.nrf-kconfig",
-        "twxs.cmake"
+        "nordic-semiconductor.nrf-kconfig"
     ],
     "unwantedRecommendations": []
 }

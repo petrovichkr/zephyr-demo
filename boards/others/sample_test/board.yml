@@ -1,0 +1,6 @@
+board:
+  name: sample_test
+  full_name: Sample Test
+  vendor: st
+  socs:
+    - name: stm32f103xb

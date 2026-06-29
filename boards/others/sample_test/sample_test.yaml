@@ -1,0 +1,19 @@
+identifier: sample_test
+name: VND Sample Test
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+ram: 20
+flash: 128
+supported:
+  - gpio
+  - spi
+  - pwm
+  - watchdog
+  - adc
+  - dma
+  - nvs
+  - counter
+vendor: st

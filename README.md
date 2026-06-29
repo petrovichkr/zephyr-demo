@@ -50,7 +50,7 @@ python -m venv .venv
 ```sh
 uv pip install west
 west update
-uv pip install -r deps/zephyr/zephyr/scripts/requirements.txt
+uv pip install -r dist/zephyrproject/zephyr/scripts/requirements.txt
 west update
 ```
 
@@ -59,7 +59,7 @@ west update
 ```sh
 pip install west
 west update
-pip install -r deps/zephyr/zephyr/scripts/requirements.txt
+pip install -r dist/zephyrproject/zephyr/scripts/requirements.txt
 west update
 ```
 

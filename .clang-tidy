@@ -1,13 +1,42 @@
----
-Checks: 'clang-diagnostic-*,clang-analyzer-*,*,-clang-analyzer-alpha.*, \
-        -llvm-include-order,-fuchsia-default-arguments,-altera-unroll-loops, \
-        -altera-struct-pack-align, -hicpp-signed-bitwise, \
-        -readability-function-cognitive-complexity, \
-        -llvmlibc-restrict-system-libc-headers, \
-        -concurrency-mt-unsafe, \
-        -cppcoreguidelines-interfaces-global-init, \
-        -cppcoreguidelines-avoid-non-const-global-variables'
-WarningsAsErrors: ''
-HeaderFilterRegex: ''
-AnalyzeTemporaryDtors: false
+Checks: "
+  clang-analyzer-*,
+  clang-diagnostic-*,
+  concurrency-*,
+  cppcoreguidelines-*,
+  -cppcoreguidelines-interfaces-global-init,
+  google-*,
+  -google-readability-function-size,
+  linuxkernel-*,
+  llvm-*,
+  misc-*,
+  readability-*,
+  -readability-function-size,
+  -readability-math-missing-parentheses,
+  portability-*,
+  performance-*,
+  "
+CheckOptions:
+  - key: readability-identifier-naming.FunctionCase
+    value: lower_case
+  - key: readability-identifier-naming.VariableCase
+    value: lower_case
+  - key: readability-identifier-naming.VariableIgnoredRegexp
+    value: "^(_cv|_uv)$"
+  - key: readability-identifier-naming.MacroCase
+    value: UPPER_CASE
+  - key: readability-identifier-naming.EnumCase
+    value: UPPER_CASE
+  - key: readability-identifier-naming.StructCase
+    value: lower_case
+  - key: cppcoreguidelines-avoid-non-const-global-variables.AllowInternalLinkage
+    value: true
+  - key: readability-identifier-length.MinimumVariableNameLength
+    value: 2
+  - key: readability-identifier-length.MinimumParameterNameLength
+    value: 2
+  - key: readability-function-cognitive-complexity.IgnoreMacros
+    value: true
+WarningsAsErrors: ""
+HeaderFilterRegex: ""
+ExcludeHeaderFilterRegex: ""
 FormatStyle: file

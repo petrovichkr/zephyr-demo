@@ -15,18 +15,18 @@
     ],
     "devicetree.modules": [
         "${workspaceFolder}",
-        "${workspaceFolder}/deps/zephyr/zephyr",
-        "${workspaceFolder}/deps/zephyr/modules/hal/*",
-        "${workspaceFolder}/deps/fwlib/*",
+        "${workspaceFolder}/dist/zephyrproject/zephyr",
+        "${workspaceFolder}/dist/zephyrproject/modules/hal/*",
+        "${workspaceFolder}/dist/fwlib/*",
     ],
-    "devicetree.zephyr": "${workspaceFolder}/deps/zephyr/zephyr",
+    "devicetree.zephyr": "${workspaceFolder}/dist/zephyrproject/zephyr",
     "editor.formatOnSave": true,
     "editor.formatOnType": true,
     "git.scanRepositories": [
         ".",
-        "deps/zephyr/zephyr",
-        "deps/zephyr/modules/hal/cmsis",
-        "deps/zephyr/modules/hal/stm32",
+        "dist/zephyrproject/zephyr",
+        "dist/zephyrproject/modules/hal/cmsis",
+        "dist/zephyrproject/modules/hal/stm32",
     ],
-    "kconfig.zephyr.base": "${workspaceFolder}/deps/zephyr/zephyr"
+    "kconfig.zephyr.base": "${workspaceFolder}/dist/zephyrproject/zephyr"
 }

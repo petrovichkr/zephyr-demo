@@ -3,4 +3,4 @@ path = .
 file = west.yml
 
 [zephyr]
-base = deps/zephyr/zephyr
+base = dist/zephyrproject/zephyr
